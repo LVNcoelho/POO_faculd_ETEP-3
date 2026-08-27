@@ -19,13 +19,5 @@ Módulo de processamento numérico construído utilizando o padrão de projeto c
 
 ---
 
-## ⚙️ Compilação e Execução
 
-Para compilar todo o pacote e a classe de teste no terminal:
 
-```bash
-# Compilar todas as classes do pacote e a Principal
-javac operacoes/*.java Principal.java
-
-# Executar a aplicação
-java Principal
